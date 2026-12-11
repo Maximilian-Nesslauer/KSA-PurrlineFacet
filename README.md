@@ -4,7 +4,7 @@ Satellite parts for small launchers in [Kitten Space Agency](https://ahwoo.com/a
 
 ## Compatibility
 
-Validated against KSA build version **2026.11.25.5949**.
+Validated against KSA build version **2026.12.7.6067**. Needs KSA 2026.12.7.6067 or newer; on KSA 2026.11.25.5949 use Facet 1.1.1.
 
 [![Watch the Prisma launch video](https://img.youtube.com/vi/jkoOCArH9X4/maxresdefault.jpg)](https://youtu.be/jkoOCArH9X4)
 
@@ -31,9 +31,9 @@ Validated against KSA build version **2026.11.25.5949**.
 | ![Facet Eye Imager](images/parts/FacetInstrA_Prefab_ImagerA.jpg) ![Facet Eye Imager (B)](images/parts/FacetInstrA_Prefab_ImagerB.jpg) | **Facet Eye Imager** | Earth observation telescope with a 60 W switched power draw, bare or with foil |
 | ![Facet Camera Pod](images/parts/FacetInstrA_Prefab_CameraPodA.jpg) | **Facet Camera Pod** | Small camera with a 15 W switched power draw |
 | ![Facet Star Tracker](images/parts/FacetInstrA_Prefab_StarTrackerA.jpg) | **Facet Star Tracker** | Star tracker |
-| ![Facet Horn Antenna](images/parts/FacetInstrA_Prefab_HornA.jpg) | **Facet Horn Antenna** | Horn antenna |
-| ![Facet Patch Antenna](images/parts/FacetInstrA_Prefab_PatchA.jpg) | **Facet Patch Antenna** | Patch antenna |
-| ![Facet Dish](images/parts/FacetVoyagerA_Prefab_DishA.jpg) | **Facet Dish** | Deploying dish antenna |
+| ![Facet Horn Antenna](images/parts/FacetInstrA_Prefab_HornA.jpg) | **Facet Horn Antenna** | Horn antenna, range power 100,000 km |
+| ![Facet Patch Antenna](images/parts/FacetInstrA_Prefab_PatchA.jpg) | **Facet Patch Antenna** | Patch antenna, range power 3,000 km |
+| ![Facet Dish](images/parts/FacetVoyagerA_Prefab_DishA.jpg) | **Facet Dish** | Deploying dish antenna, range power 1,000,000,000 km |
 | ![Facet Science Boom](images/parts/FacetVoyagerA_Prefab_BoomA.jpg) | **Facet Science Boom** | Deploying science boom |
 | ![Facet Voyager Tank](images/parts/FacetVoyagerA_Prefab_TankA.jpg) ![Facet Voyager Tank (B)](images/parts/FacetVoyagerA_Prefab_TankB.jpg) | **Facet Voyager Tank** | Tank for about 414 kg of propellant, bare or in silver foil |
 | ![Alcor Kick Engine](images/parts/AlcorEngineA_Prefab_AlcorA.jpg) | **Alcor Kick Engine** | Kick engine on stock MMH and NTO with a gimbal slew limit of 6 degrees per second |
@@ -43,6 +43,8 @@ Original parts and finishes on one sheet: [images/parts/all-parts.jpg](images/pa
 Rack, Adapter, Bus and Battery come bare, in gold foil or in white cloth; the Imager and the Voyager Tank also come with foil. Sizes and texture density follow the stock parts. A cube satellite leaves the rack with its decoupler and tumbles unless something controls it. A Bus rides on a stock 0.5 m decoupler.
 
 The Bus and all three Cube sizes have power switches and status lights for their avionics. The Bus has a radiation tolerance of 1000 Gy, an upset dose of 900 mSv and 1 g/cm2 of shielding. Each Cube has a tolerance of 50 Gy, an upset dose of 45 mSv and 0.5 g/cm2 of shielding.
+
+An uncrewed vehicle has full control only while it has a signal from a ground station or a relay. The Bus and the Cube 12U have a built-in antenna with a range power of 1,000 km and a relay power of 5 W, which reaches a ground station up to 500,000 km away; the Cube 3U and 6U have 100 km and 2 W, about 158,000 km to a ground station. The Patch Antenna (3,000 km, 5 W, about 866,000 km), the Horn Antenna (100,000 km, 10 W, about 5,000,000 km) and the Dish (1,000,000,000 km, 40 W, 500,000,000 km, enough to reach Mars from an Earth ground station) add range, and a vehicle uses its strongest antenna. The range between two nodes is the square root of the product of their range powers, and a ground station has 250,000,000 km. A relay draws its relay power only while it relays, so plan solar wings or a battery for the 40 W of the Dish.
 
 Deploy a Tracking Wing to let it turn toward the Sun at up to 5 degrees per second. Saved vehicles keep their original wings and those wings work as before in flight.
 

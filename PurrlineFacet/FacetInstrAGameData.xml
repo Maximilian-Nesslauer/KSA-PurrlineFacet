@@ -38,6 +38,12 @@
     <EditorTags Modify="Extend">
       <EditorTag Ref="Cargo" />
     </EditorTags>
+    <Components Modify="Extend">
+      <Antenna>
+        <RangePower Km="100000" />
+        <RelayConsumed W="10" />
+      </Antenna>
+    </Components>
     <Connectors Modify="Extend">
       <Connector Key="_connector1Surface" Modify="Patch">
         <Flags>ToSurface</Flags>
@@ -59,6 +65,12 @@
     <EditorTags Modify="Extend">
       <EditorTag Ref="Cargo" />
     </EditorTags>
+    <Components Modify="Extend">
+      <Antenna>
+        <RangePower Km="3000" />
+        <RelayConsumed W="5" />
+      </Antenna>
+    </Components>
     <Connectors Modify="Extend">
       <Connector Key="_connector1Surface" Modify="Patch">
         <Flags>ToSurface</Flags>

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+Antennas for the probe cores and the antenna parts, validated against KSA build version 2026.12.7.6067 and needing it. KSA 2026.12.7.6067 gives an uncrewed vehicle control only while it has a signal, so the Facet Bus has a built-in antenna with a range power of 1,000 km and a relay power of 5 W, the CubeSats 3U and 6U one with 100 km and 2 W, and the CubeSat 12U one with 1,000 km and 5 W. The Patch Antenna (3,000 km, 5 W), the Horn Antenna (100,000 km, 10 W) and the Dish (1,000,000,000 km, 40 W, which reaches Mars from an Earth ground station) are now working antennas. All finishes of a part have the same antenna. Part IDs, shapes, colliders and masses are the same as in 1.1.1. This version does not work on older KSA builds, because the game drops the part rows with the antenna data; use 1.1.1 there.
+
 ## 1.1.1
 
 - Mark the mod as compatible with KSA 2026.11.25.5949. No functional changes.
