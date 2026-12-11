@@ -56,6 +56,10 @@
       <Diameter M="0.5" />
     </Diameters>
     <Components Modify="Extend">
+      <Antenna>
+        <RangePower Km="1000000000" />
+        <RelayConsumed W="40" />
+      </Antenna>
       <KeyframeAnimationModule Key="DishAnimation" ShowDeployRetract="true">
         <KeyframeAnimation Ref="FacetVoyagerA_Prefab_DishA_Anim" />
       </KeyframeAnimationModule>

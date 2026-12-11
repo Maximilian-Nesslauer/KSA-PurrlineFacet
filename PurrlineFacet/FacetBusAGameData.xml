@@ -22,6 +22,10 @@
     </Diameters>
     <Components Modify="Extend">
       <Control />
+      <Antenna>
+        <RangePower Km="1000" />
+        <RelayConsumed W="5" />
+      </Antenna>
       <Battery>
         <MaximumCapacity J="1440000" />
       </Battery>
